@@ -1,0 +1,3 @@
+interface:
+  display_name: "领域建模"
+  short_description: "对照代码澄清业务术语、记录架构决策，构建并完善项目的领域模型"

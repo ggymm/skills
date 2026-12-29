@@ -1,0 +1,5 @@
+interface:
+  display_name: "改进代码库架构"
+  short_description: "扫描代码库并展示架构改进机会，再通过分轮追问细化选中的方案"
+policy:
+  allow_implicit_invocation: false

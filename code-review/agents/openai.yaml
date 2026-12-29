@@ -1,0 +1,3 @@
+interface:
+  display_name: "代码审查"
+  short_description: "从编码规范和需求规格两个维度分别审查指定基线以来的代码变更"

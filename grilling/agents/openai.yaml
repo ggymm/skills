@@ -1,0 +1,3 @@
+interface:
+  display_name: "分轮追问"
+  short_description: "分轮追问计划、决策或想法，逐步检验思路，直到双方达成共识"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "会话交接"
+  short_description: "将当前会话提炼成交接文档，方便其他智能体接续已有工作"
+policy:
+  allow_implicit_invocation: false

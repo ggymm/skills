@@ -1,0 +1,3 @@
+interface:
+  display_name: "故障诊断"
+  short_description: "复现疑难缺陷及性能回退，逐一验证原因并检查修复效果"

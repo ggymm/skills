@@ -1,0 +1,3 @@
+interface:
+  display_name: "代码库设计"
+  short_description: "统一深模块设计术语，用小接口封装复杂行为并支持接口测试"

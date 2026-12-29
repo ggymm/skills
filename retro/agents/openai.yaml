@@ -1,0 +1,5 @@
+interface:
+  display_name: "编程复盘"
+  short_description: "复盘一次编程会话，按问题的严重程度提出工作环境改进建议"
+policy:
+  allow_implicit_invocation: false
